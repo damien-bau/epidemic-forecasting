@@ -1,4 +1,4 @@
-# Mechanistic vs. Data-Driven Epidemic Forecasting
+# SEIR vs. Statistical Epidemic Forecasting
 
 ---
 
