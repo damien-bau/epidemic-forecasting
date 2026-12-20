@@ -1,0 +1,27 @@
+# misc
+*.txt
+/data/raw_data.csv
+
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
